@@ -1,9 +1,7 @@
-# NeKernel Wiki
-
-## Brief
+# Welcome!
 
 This wiki groups tutorials and documentation on NeKernel.
 
-## Why?
+## Purpose:
 
-In order for contributors to better understand the architecture and design trade-offs..
+The NeKernel wifi is a collection of pages - made to make contribution easier. Expect more wiki pages soon.
