@@ -1,6 +1,6 @@
-# Welcome!
+# NeKernel Wiki
 
-This wiki groups tutorials and documentation on NeKernel.
+This wiki groups tutorials and documentation on the NeKernel and its components.
 
 ## Purpose of the wiki
 
