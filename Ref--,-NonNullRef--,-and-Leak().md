@@ -16,4 +16,5 @@ USER_PROCESS& raw = proc.Leak();        // Expose for manual use (e.g., Status =
 Ties to MP scheduler: Enables leak-free handoffs (e.g., TheCurrentProcess().Leak().ProcessId) without alloc/copy tax.
 
 SOFTWARE: ne_kernel
+<br/>
 AUTHOR: Amlal El Mahrouss
