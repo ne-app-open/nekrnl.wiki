@@ -13,3 +13,6 @@ DDK_EXTERN void* ke_call_dispatch(const char* name, int32_t cnt, void* data, siz
   return __ke_call_dispatch(ddk_fnv_64(name), cnt, data, sz);
 }
 ```
+
+SOFTWARE: libDDK.dll
+AUTHOR: Amlal El Mahrouss
