@@ -1,4 +1,4 @@
-## Brief
+## Abstract
 
 The `libDDK` takes care of dispatching the kernel calls to `ne_kernel` according to the architecture.
 Each symbol must be hashed before being processed by the syscall/kerncall dispatch of `ne_kernel`
