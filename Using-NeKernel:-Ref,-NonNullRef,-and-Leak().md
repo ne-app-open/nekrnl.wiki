@@ -14,4 +14,4 @@ Ref<USER_PROCESS> proc = FooBar(pid);  // Wraps USER_PROCESS value
 USER_PROCESS& raw = proc.Leak();        // Expose for manual use (e.g., Status = kRunning)
 ```
 
-`NonNullRef<T>`: Strict wrapper around `Ref<T>`—rejects nulls at ctor via `MUST_PASS`; forbids default/null ctors. Enforces non-null chains.
+`NonNullRef<T>`: Strict wrapper around `Ref<T>` rejects nulls at ctor via `MUST_PASS`.
