@@ -1,3 +1,3 @@
 # Figure 1:
 
-![NeKernel Architecture](https://imgur.com/Ik6npCT)
+<img width="768" height="933" alt="image" src="https://github.com/user-attachments/assets/36ceee67-4031-4024-bd38-10118aa2f29e" />
