@@ -1,4 +1,4 @@
-# Using AI on NeKernel:
+# Using "AI" on NeKernel:
 
 Please read this: https://docs.kernel.org/process/coding-assistants.html
 
