@@ -1,3 +1,6 @@
-## Hey!
+Welcome to the ne_kernel wiki!
 
-Welcome to the ne_kernel wiki! Have a seat!
+## Related pages:
+
+- [https://github.com/ne-app-open/ncc/wiki](https://github.com/ne-app-open/ncc/wiki)
+- [https://github.com/ne-app-open/src/wiki](https://github.com/ne-app-open/src/wiki)
