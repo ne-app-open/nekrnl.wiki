@@ -2,7 +2,7 @@
 
 Please read this: https://docs.kernel.org/process/coding-assistants.html
 
-## Note for Contributors:
+## Note for Contributors and Team Members:
 
 ## Test your code!
 
