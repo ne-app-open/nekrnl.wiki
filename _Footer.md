@@ -1,4 +1,4 @@
-# Using "AI" on NeKernel:
+# Using "AI" on Ne.app Kernel:
 
 Please read this: https://docs.kernel.org/process/coding-assistants.html
 
@@ -14,4 +14,4 @@ Please actually test your code before submitting!
 They will be closed after a week. Inactive PRs stalls everything.
 
 Cheers.
-Amlal
+Amlal @ Ne.app
