@@ -4,10 +4,12 @@ Please read this: https://docs.kernel.org/process/coding-assistants.html
 
 ## Note for Contributors and Team Members:
 
-## Test your code!
+## Test the feature:
 
 If it can't run on your machine, you can't PR it.
-Please actually test your code before submitting!
+Please actually test your code before sending a PR alongside a set of tests.
+
+Any PRs that tries to address useless bugs or nitpicking will be ignored and their author will receive a cooldown on contribution.
 
 ## On inactive PRs:
 
