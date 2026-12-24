@@ -1,4 +1,26 @@
-Welcome to the ne_kernel wiki!
+## Welcome:
+
+Welcome to the Ne.app Kernel wiki.
+
+## Notice on code-base conventions:
+
+```
+- eValue -> Enum Val
+- sValue -> Static Val
+- kValue -> "Generic" Val
+```
+
+### Examples:
+
+```
+eNVMECmdProbePartitionStart;
+```
+
+Or...
+
+```
+kNVMEPacketTypeMagic;
+```
 
 ## Related pages:
 
